@@ -68,8 +68,11 @@
 
 // TODO: Овде укључујете поглавља
 #include "poglavlja/1-uvod.typ"
-#include "poglavlja/2-stanje.typ"
-#include "poglavlja/7-zakljucak.typ"
+#include "poglavlja/2-teorijske-osnove.typ"
+#include "poglavlja/3-arhitektura.typ"
+#include "poglavlja/4-komunikacija.typ"
+#include "poglavlja/5-upotreba.typ"
+#include "poglavlja/6-zakljucak.typ"
 
 
 
