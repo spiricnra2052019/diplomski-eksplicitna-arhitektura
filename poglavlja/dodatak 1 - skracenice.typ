@@ -14,6 +14,7 @@
         [API], [Application Programming Interface (апликациони програмски интерфејс)],
         [CQRS], [Command Query Responsibility Segregation (раздвајање одговорности
             команди и упита)],
+        [CQS], [Command Query Separation (раздвајање команди и упита)],
         [DDD], [Domain-Driven Design (дизајн вођен доменом)],
         [HTTP], [HyperText Transfer Protocol (протокол за пренос хипертекста)],
         [PR], [Public Relations (односи с јавношћу)],
